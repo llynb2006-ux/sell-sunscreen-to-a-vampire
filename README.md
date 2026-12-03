@@ -1,10 +1,6 @@
-# sell-sunscreen-to-a-vampire
+# Sell Sunscreen to a Vampire
 
-[![make.fun](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
-[![Rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/llynb2006-ux/sell-sunscreen-to-a-vampire/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
-[![Reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/llynb2006-ux/sell-sunscreen-to-a-vampire/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
-
-Entry for the make.fun bounty 'Sell Sunscreen to a Vampire': a program that writes one one-line pitch for sunscreen to a vampire.
+This is a one-line entry for the make.fun contest **Sell Sunscreen to a Vampire**.
 
 ## Entry
 
@@ -12,8 +8,8 @@ One sunrise without it and you're not immortal anymore — you're dust with grea
 
 ## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-The program writes the entry to `/output/entry.txt`.
+Running `main.py` writes the line above to `/output/entry.txt` and prints it.
